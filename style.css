@@ -1,0 +1,209 @@
+*{
+margin : 0;
+padding : 0;
+font-family : Arial;
+}
+.front{
+background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+min-height: 100vh;
+display : flex;
+justify-content : center;
+align-items : center;
+
+}
+.cantiner1{
+    background-color : white;
+    height : 400px;
+    width : 400px;
+    border-radius : 10px;
+}
+.tic-tok{
+     font-size : 40px ;
+    margin-top : 30px;
+    margin-left : 100px;
+     display : flex;
+     
+
+}
+.text {
+    margin-top : 20px;
+    margin-left : 70px;
+
+}
+.player1{
+    display : flex;
+    margin-top : 30px;
+    margin-left : 30px;
+    font-size : 15px
+}
+.name1 input{
+    margin-top : 10px;
+    margin-left : 30px;
+    display :flex ;
+    width : 300px;
+    padding : 5px;
+    font-size : 16px;
+    height : 30px;
+    border-radius  : 8px;
+     border : 2px solid silver;
+    
+}
+.player2 {
+    display: flex;
+    margin-top : 30px;
+    margin-left : 30px;
+    font-size : 15px
+    
+
+}
+.name2 input{
+    display : flex;
+    margin-top: 10px;
+    margin-left : 30px;
+    width : 300px;
+    padding : 5px;
+    font-size : 16px;
+    height : 30px;
+    border-radius : 8px;
+    border : 2px solid silver;
+    
+}
+.startbtn{
+    display: flex;
+    margin-top : 30px;
+    margin-left : 30px;
+    font-size : 15px;
+    width : 315px;
+    padding : 5px;
+    font-size : 16px;
+    height : 40px;
+    background-color : blueviolet;
+    color : white;
+    border-radius : 8px;
+    border : 2px solid blueviolet;
+    text-align : center;
+    align-items : center;
+    justify-content: center; 
+}
+ input:hover {
+    outline: none;
+    border-color: #667eea;
+}
+.startbtn:hover {
+    outline : none;
+    border-color : #667eea;
+}
+.anurag{
+    display : none;
+}
+
+    
+
+.page {
+    display : none;
+}
+.cantnair {
+    padding: 5px;
+    color: white;
+    height: 70vmin;
+    display: flex;
+    flex-wrap : wrap;
+    
+    justify-content: center;
+    align-items: center;
+}
+
+.game {
+    height: 60vmin;
+    width: 60vmin;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    justify-content: center;
+    align-items: center;
+}
+
+.box {
+   
+    height: 18vmin;
+    width: 18vmin;
+    border-radius: 8px;
+    border: none;
+   
+    font-size: 5vmin;
+    
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.resetbtn {
+    margin-left : 368px;
+    font-size : 3vmin;
+    padding : 0.5rem;
+    border-radius : 2vmin;
+
+
+}
+.homepage {
+    margin-left : 368px;
+    font-size : 3vmin;
+    padding : 0.5rem;
+    border-radius : 2vmin;
+    display : flex;
+    margin-top : 10px;
+
+}
+
+    
+
+.background {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height : 100vh;
+    
+}
+h1 {
+    color : white;
+    text-align : center;
+
+}
+.newbtn{
+    display : flex;
+    margin-top : 2vmin;
+     margin-left : 368px;
+    padding : 0.5rem;
+    font-size : 3vmin;
+    color : black;
+    background-color : rgb(170, 255, 0);
+    border-radius: 2vmin;
+}
+.win {
+    font-size : 8vmin;
+    text-align : center ;
+    color : white ;
+    margin-top : 10vmin;
+}
+.hide{
+    display : none;
+}
+.border {
+
+    color : #fff;
+    background-color : #222;
+    
+}
+.border:hover {
+     
+    box-shadow : 0 0 10px white;
+    transition : box-shadow 0.3s ease-in-out;             
+
+}
+.color {
+           background-color : white;
+           color : black;
+
+}
+.color:hover{
+    background-color : red;
+    box-shadow : 0 0 40px rgba(255,0,0,0.8);
+    transition : box-shadow 0.5s ease-in-out ;
+}
